@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+app_run.log
+run_test.log
+
+data/known_faces/*
+!data/known_faces/.gitkeep
+data/unknown_captures/*
+!data/unknown_captures/.gitkeep
